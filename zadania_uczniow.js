@@ -7,13 +7,14 @@
 // 3. W Części 3 (po wdrożeniu na Cloudflare) zmień pole 'wdrozenieCloudflare' na:
 //    "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 
+
 const profilUcznia = {
-    imieNazwisko: "WPISZ SWOJE IMIĘ I NAZWISKO",
-    klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zagadka Trójkąta Prostokątnego (Twierdzenie Pitagorasa)",
-    trescZadania: "Trójkąt prostokątny ma przyprostokątne o długości a = 6 cm oraz b = 8 cm. Oblicz długość przeciwprostokątnej c (wpisz samą liczbę).",
-    wzorMatematyczny: "a² + b² = c²   ⇒   6² + 8² = 36 + 64 = 100",
-    poprawnaOdpowiedz: "10",
-    podpowiedz: "Wyciągnij pierwiastek kwadratowy ze 100!",
-    wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
+  imieNazwisko: "Daniel Leż",
+  klasa: "4 Technikum Programistyczne",
+  tytulZadania: "Pole trójkąta o znanej podstawie i wysokości",
+  trescZadania: "Trójkąt ma podstawę a = 12 cm i wysokość h = 5 cm. Oblicz jego pole w cm² (wpisz samą liczbę).",
+  wzorMatematyczny: "P = (a · h) / 2 ⇒ (12 · 5) / 2 = 60 / 2",
+  poprawnaOdpowiedz: "30",
+  podpowiedz: "Pomnóż podstawę przez wysokość, a wynik podziel przez 2.",
+  wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
