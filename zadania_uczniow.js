@@ -4,13 +4,14 @@
 // UWAGA: Szef projektu zmienił ten plik na gałęzi main!
 // Rozwiąż konflikt podczas git merge, zachowując SWOJE imię i SWOJE zadanie!
 
+
 const profilUcznia = {
-    imieNazwisko: "SZEF PROJEKTU (Nadpisano na gałęzi main - zastąp swoim imieniem!)",
-    klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zadanie Tymczasowe Szefa (Zastąp swoim zadaniem!)",
-    trescZadania: "Ile wynosi 2 + 2 * 2? (Pamiętaj o kolejności wykonywania działań!).",
-    wzorMatematyczny: "2 + (2 * 2) = 2 + 4 = 6",
-    poprawnaOdpowiedz: "6",
-    podpowiedz: "Najpierw mnożenie, potem dodawanie!",
-    wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
+  imieNazwisko: "Daniel Leż",
+  klasa: "4 Technikum Programistyczne",
+  tytulZadania: "Pole trójkąta o znanej podstawie i wysokości",
+  trescZadania: "Trójkąt ma podstawę a = 12 cm i wysokość h = 5 cm. Oblicz jego pole w cm² (wpisz samą liczbę).",
+  wzorMatematyczny: "P = (a · h) / 2 ⇒ (12 · 5) / 2 = 60 / 2",
+  poprawnaOdpowiedz: "30",
+  podpowiedz: "Pomnóż podstawę przez wysokość, a wynik podziel przez 2.",
+  wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
